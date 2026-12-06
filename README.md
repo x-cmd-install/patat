@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,752 · **Forks**: 66 · **Open issues**: 90 · **Contributors**: 23
+- **Stars**: 2,753 · **Forks**: 66 · **Open issues**: 90 · **Contributors**: 23
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-08 | 0 | 0 | 0 | 1 | 2 | 2 |
-| 360d | 2025-12-10 | 0 | 2 | 0 | 1 | 5 | 5 |
-| last720d | 2024-12-15 | 6 | 11 | 0 | 5 | 9 | 35 |
+| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-09 | 0 | 0 | 0 | 1 | 2 | 1 |
+| 360d | 2025-12-11 | 0 | 2 | 0 | 1 | 5 | 5 |
+| last720d | 2024-12-16 | 6 | 11 | 0 | 5 | 9 | 35 |
 
 ## Release assets
 
@@ -70,6 +70,20 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [patat-v0.15.2.0-darwin-arm64.zip](https://github.com/jaspervdj/patat/releases/download/v0.15.2.0/patat-v0.15.2.0-darwin-arm64.zip) | 30.0 MiB | `native/darwin/arm64` |
 | [patat-v0.15.2.0-linux-x86_64.tar.gz](https://github.com/jaspervdj/patat/releases/download/v0.15.2.0/patat-v0.15.2.0-linux-x86_64.tar.gz) | 14.9 MiB | `native/linux/x64` |
+
+## Distribution status
+
+Reported by **37** distros on [repology.org](https://repology.org/project/patat). **13** are ✅ on the latest upstream release, **23** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.15.2.0` | ✅ latest |
+| Debian 14 | `0.15.2.0` | ✅ latest |
+| Debian 13 | `0.14.1.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.15.2.0` | ✅ latest |
+| Ubuntu 24.04 LTS | `0.11.0.0` | ⚠️ outdated |
+| Homebrew | `0.15.2.0` | ✅ latest |
+| Fedora rawhide | `0.15.2.0` | ✅ latest |
 
 ## Improve this data
 
@@ -80,4 +94,4 @@ Install metadata for patat lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:30:16Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T09:09:56Z._
