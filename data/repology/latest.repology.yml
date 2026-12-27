@@ -49,6 +49,19 @@
     - felix@debian.org
   categories:
     - misc
+- repo: ubuntu_20_04
+  subrepo: focal/universe
+  srcname: patat
+  binnames:
+    - patat
+  visiblename: patat
+  version: 0.8.4.0
+  origversion: 0.8.4.0-1build2
+  status: outdated
+  maintainers:
+    - felix+debian@gueux.org
+  categories:
+    - universe/misc
 - repo: debian_14
   subrepo: forky/main
   srcname: patat
@@ -306,7 +319,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: patat
   binnames:
     - patat
@@ -319,7 +332,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: patat
   binnames:
     - patat
@@ -406,19 +419,6 @@
   visiblename: patat
   version: 0.5.2.2
   origversion: 0.5.2.2-2
-  status: outdated
-  maintainers:
-    - felix+debian@gueux.org
-  categories:
-    - universe/misc
-- repo: ubuntu_20_04
-  subrepo: focal/universe
-  srcname: patat
-  binnames:
-    - patat
-  visiblename: patat
-  version: 0.8.4.0
-  origversion: 0.8.4.0-1build2
   status: outdated
   maintainers:
     - felix+debian@gueux.org
@@ -534,3 +534,15 @@
     - swt@techie.net
   categories:
     - universe/misc
+- repo: vaur
+  srcname: patat-bin
+  binname: patat-bin
+  visiblename: patat-bin
+  version: 0.15.2.0
+  origversion: 0.15.2.0-1
+  status: newest
+  summary: Terminal-based presentations using Pandoc
+  maintainers:
+    - jaspervdj@aur
+  licenses:
+    - GPL2
