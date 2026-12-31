@@ -30,9 +30,9 @@ Overall score: **3.2 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 4/29 approved changesets -- score normalized to 1
 - **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
-- **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (1/10) — Found 4/29 approved changesets -- score normalized to 1
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
 
@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,753 · **Forks**: 66 · **Open issues**: 90 · **Contributors**: 23
+- **Stars**: 2,754 · **Forks**: 66 · **Open issues**: 90 · **Contributors**: 23
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-03 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 360d | 2026-01-04 | 0 | 2 | 0 | 1 | 5 | 5 |
-| last720d | 2025-01-09 | 6 | 11 | 0 | 5 | 9 | 35 |
+| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-04 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 360d | 2026-01-05 | 0 | 2 | 0 | 1 | 5 | 5 |
+| last720d | 2025-01-10 | 6 | 11 | 0 | 5 | 9 | 35 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for patat lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:22:02Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:30:04Z._
